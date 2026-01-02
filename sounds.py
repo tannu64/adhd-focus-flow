@@ -2,7 +2,7 @@
 Sound utility for ADHD-friendly notifications
 Uses Windows system sounds - no external dependencies needed
 """
-#coded by: Tanveer Hussain
+#coded by: Tanveer
 import winsound
 import time
 
